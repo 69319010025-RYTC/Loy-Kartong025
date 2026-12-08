@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ลอยกระทง — แสงคืนแม่น้ำ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <div id="loading"><div class="loading-mark">ล</div><p>กำลังพาเรือมาถึงริมฝั่ง...</p></div>
+  <canvas id="scene"></canvas>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">✦</span><div><strong>ลอยกระทง</strong><small>LIGHT OF THE RIVER</small></div></div>
+    <nav><button id="viewBtn" class="icon-btn" title="มุมมองเต็มจอ">⌗</button><button id="soundBtn" class="icon-btn" title="เพลง">♫</button></nav>
+  </header>
+
+  <aside class="wish-panel">
+    <div class="panel-kicker">ค่ำคืนแห่งคำอธิษฐาน</div>
+    <h1>ลอยความตั้งใจ<br><em>ลงสู่สายธาร</em></h1>
+    <p class="intro">เขียนชื่อและความปรารถนา แล้วปล่อยกระทงของคุณให้ล่องไปตามแสงดาว</p>
+    <form id="wishForm">
+      <label for="nameInput">ชื่อของคุณ</label>
+      <input id="nameInput" maxlength="18" placeholder="เช่น ดาริน" autocomplete="off" />
+      <label for="wishInput">คำอธิษฐาน</label>
+      <textarea id="wishInput" maxlength="80" rows="3" placeholder="ขอให้..."></textarea>
+      <button class="launch-btn" type="submit"><span>ลอยกระทง</span><b>→</b></button>
+    </form>
+  </aside>
+
+  <div class="river-label"><span></span><p>แม่น้ำเจ้าพระยา • เชียงใหม่</p><span></span></div>
+  <div id="toast" role="status"></div>
+  <div class="hint">ลากเพื่อดูรอบทิศทาง <b>•</b> เลื่อนเพื่อซูม</div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
